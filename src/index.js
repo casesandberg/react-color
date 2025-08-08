@@ -21,3 +21,4 @@ export { default as Hue } from './components/common/Hue'
 export { default as Raised } from './components/common/Raised'
 export { default as Saturation } from './components/common/Saturation'
 export { default as Swatch } from './components/common/Swatch'
+export { default as GradientPicker } from './components/gradientpicker/GradientPicker.js';
